@@ -1,5 +1,7 @@
 # toon-skill
 
+[![CI](https://github.com/sheikhsajid69/toon-skill/actions/workflows/ci.yml/badge.svg)](https://github.com/sheikhsajid69/toon-skill/actions/workflows/ci.yml)
+
 A Claude [skill](https://docs.claude.com/en/docs/agents-and-tools/agent-skills/overview) that compresses large, heavy prompts into lean, unambiguous specs for AI coding agents — encoding any structured data inside the prompt as [TOON](https://github.com/toon-format/toon) (Token-Oriented Object Notation) to cut token usage.
 
 Triggered by starting a message with `/toon`, or by asking to compress/optimize/reduce the token cost of a prompt headed for a coding agent (Claude Code, Cursor, Copilot, Antigravity, OpenCode, Windsurf, etc.).
@@ -66,6 +68,13 @@ toon-skill/
 ├── install.sh
 ├── LICENSE
 └── SECURITY.md
+```
+
+## Testing
+
+Run the test suite:
+```bash
+pytest tests/
 ```
 
 ## License
